@@ -22,6 +22,8 @@ export const CHAT_CSS = `
 .cch-root button{font:inherit;cursor:pointer}
 .cch-root :focus-visible{outline:2px solid var(--color-border-focus);outline-offset:2px}
 .cch-dock{position:fixed;bottom:calc(20px + var(--cactus-bottom-bar-offset,0px));z-index:2147483000;display:flex;flex-direction:column;gap:10px;max-width:calc(100vw - 32px)}
+.cch-dock{pointer-events:none}
+.cch-dock>:not(.cch-peeks),.cch-peek,.cch-peek-x{pointer-events:auto}
 .cch-dock.right{right:20px;align-items:flex-end}
 .cch-dock.left{left:20px;align-items:flex-start}
 .cch-dock{transition:transform 240ms ease-out}
